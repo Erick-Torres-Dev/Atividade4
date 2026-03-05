@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "scripts": {
     "lint": "htmlhint index.html",
-    "build": "mkdir -p build && cp index.html style.css script.js build/"
+    "build": "mkdir -p dist && cp index.html style.css script.js dist/"
   },
   "devDependencies": {
     "htmlhint": "^1.1.4"
